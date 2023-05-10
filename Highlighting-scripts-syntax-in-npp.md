@@ -1,5 +1,5 @@
-There's no need to use it if you don't need it.
-That text below is my script engine UDL, which needs to be written into an *.xml file and put into your `%APPDATA%\Roaming\Notepad++\userDefineLangs` dir.
+This one is optional. Do not use it if you don't need it.
+The text below is my script engine UDL, which needs to be written into an *.xml file and put into your `%APPDATA%\Roaming\Notepad++\userDefineLangs` directory.
 # Here it goes
 ```
 <NotepadPlus>
