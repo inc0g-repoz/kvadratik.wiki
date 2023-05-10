@@ -1,4 +1,5 @@
-`<NotepadPlus>
+```
+<NotepadPlus>
     <UserLang name="kvad-FFFFFF" ext="ksf" udlVersion="1.0">
         <Settings>
             <Global caseIgnored="no" allowFoldOfComments="no" forcePureLC="0" foldCompact="no" />
@@ -58,4 +59,5 @@
             <WordsStyle name="DELIMITERS8" fgColor="000000" bgColor="FFFFFF" fontName="Consolas" fontStyle="0" nesting="0" />
         </Styles>
     </UserLang>
-</NotepadPlus>`
+</NotepadPlus>
+```
