@@ -1,5 +1,6 @@
 There's no need to use it if you don't need it.
-That text below is my script engine UDL, which needs to be written into an *.xml file and put into your `%APPDATA%\Roaming\Notepad++\userDefineLangs` dir. Here it goes:
+That text below is my script engine UDL, which needs to be written into an *.xml file and put into your `%APPDATA%\Roaming\Notepad++\userDefineLangs` dir.
+# Here it goes
 ```
 <NotepadPlus>
     <UserLang name="kvad-FFFFFF" ext="ksf" udlVersion="1.0">
@@ -63,7 +64,7 @@ That text below is my script engine UDL, which needs to be written into an *.xml
     </UserLang>
 </NotepadPlus>
 ```
-And one for those who are using [Material Theme](https://github.com/Codextor/npp-material-theme) like I do:
+# And one for [Material Theme](https://github.com/Codextor/npp-material-theme)
 ```
 <NotepadPlus>
     <UserLang name="kvad-263238" ext="ksf" udlVersion="1.0">
