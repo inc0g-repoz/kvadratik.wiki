@@ -64,7 +64,7 @@ That text below is my script engine UDL, which needs to be written into an *.xml
     </UserLang>
 </NotepadPlus>
 ```
-# And one for [Material Theme](https://github.com/Codextor/npp-material-theme)
+# And one for those who're using [Material Theme](https://github.com/Codextor/npp-material-theme)
 ```
 <NotepadPlus>
     <UserLang name="kvad-263238" ext="ksf" udlVersion="1.0">
