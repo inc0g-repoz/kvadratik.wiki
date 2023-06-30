@@ -1,4 +1,4 @@
-You don't need nothing to start. A simple event handler declaration would start with a keyword **on** followed by the name of some event to be handled and it's reference in the arguments.
+````You don't need nothing to start. A simple event handler declaration would start with a keyword **on** followed by the name of some event to be handled and it's reference in the arguments.
 ```
 on eventName(e) {
    ...
@@ -41,7 +41,7 @@ on test(e) {
 ```
 To let the engine handle your events simply pass them to a ScriptManager instance.
 ```
-public class Bootstrap {
+**public class** Bootstrap {
 
     public static void main(String[] args) throws IOException {
         Kvadratik kvad = new Tester();
