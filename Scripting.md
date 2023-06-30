@@ -31,7 +31,7 @@ on test(e) {
     }
 
     // For-loop
-    for (int j = 1; j <= 2; j = j + 1) {
+    for (var j = 1; j <= 2; j = j + 1) {
         e.log.info(j);
     }
 
