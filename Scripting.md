@@ -1,4 +1,4 @@
-````You don't need nothing to start. A simple event handler declaration would start with a keyword **on** followed by the name of some event to be handled and it's reference in the arguments.
+You don't need nothing to start. A simple event handler declaration would start with a keyword **on** followed by the name of some event to be handled and it's reference in the arguments.
 ```
 on eventName(e) {
    ...
