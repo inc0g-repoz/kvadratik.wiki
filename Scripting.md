@@ -41,7 +41,7 @@ on test(e) {
 ```
 To let the engine handle your events simply pass them to a ScriptManager instance.
 ```
-**public class** Bootstrap {
+public class Bootstrap {
 
     public static void main(String[] args) throws IOException {
         Kvadratik kvad = new Tester();
